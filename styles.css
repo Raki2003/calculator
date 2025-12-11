@@ -27,7 +27,7 @@ body {
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: var(--text-primary);
-    background-color: var(--light-bg);
+    background-color: var(red);
     overflow-x: hidden;
 }
 
